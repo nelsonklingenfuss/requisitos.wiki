@@ -23,7 +23,7 @@ FLUXO PRINCIPAL
 
 FLUXOS ALTERNATIVOS
 
-Nome da turma duplicado
+ Nome da turma duplicado
 
 1. Sistema valida regra de negócio RN1
 1. Sistema exibe mensagem "Já existe turma com o mesmo nome"
