@@ -43,6 +43,6 @@ TURMA
 (RN1) Validar o nome da turma
 
 * O sistema não deve permitir o cadastro de turma com um nome já existente
-(RN2) Validar a duplicidade de curso/ano/disciplina
 
+(RN2) Validar a duplicidade de curso/ano/disciplina
 * O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
