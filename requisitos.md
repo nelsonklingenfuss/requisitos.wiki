@@ -1,3 +1,4 @@
 Cadastro
 - [Cadastra turma](cadastrar-turma)
-- [Cadastra disciplina](cadastro-disciplina)
+- [Cadastra disciplina](cadastrar-disciplina)
+- [Cadastrar aluno](cadastrar-aluno)
