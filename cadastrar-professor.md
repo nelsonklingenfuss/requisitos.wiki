@@ -23,13 +23,13 @@ Ser responsável por uma disciplina.
 
 ### ESTRUTURAS DE DADOS
 
-(ALUNO)
+(professor)
 
 * Nome.
-* Aluno Responsável.
+* Disciplina responsável.
 
 ### REGRAS DE NEGÓCIO
 
-(R1) Validar o nome de aluno
+(R1) Validar o nome de professor
 
 O sistema deve permitir o cadastro de professores com um nome já existente se eles tiverem um cadastro diferente.
