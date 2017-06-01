@@ -5,10 +5,10 @@
 * Professor
 
 ### PRÉ-CONDIÇÕES
-1. cadastro de alunos
-2. cadastro de professor
-3. cadastro de disciplina
-4. cadastro de turma
+1. [cadastro de alunos](cadastrar-aluno)
+2. [cadastro de professor](cadastrar-professor)
+3. [cadastro de disciplina](cadastrar-disciplina)
+4. [cadastro de turma](cadastrar-turma)
 
 ### FLUXO PRINCIPAL
 1. O usuário entra no sistema de avaliações
