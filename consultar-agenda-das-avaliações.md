@@ -1,35 +1,35 @@
-DESCRIÇÃO
+### DESCRIÇÃO
+* Permite a consulta para verificar o agendamento de atividades
 
-Permite a consulta para verificar o agendamento de atividades
+### ATORES
+* Professor
 
-ATORES
+### PRÉ-CONDIÇÕES
+* Agendamento de avaliações
 
-Professor
-PRÉ-CONDIÇÕES
+### FLUXO PRINCIPAL
+1. O usuário entra no sistema de avaliações
+2. O sistema verifica o ID do professor
+3. O sistema verifica a disciplina associada
+4. O usuário entra no sistema turma
+5. o sistema verifica os dados de turma
+6. O usuário verifica as atividade agendadas
+7. o usuário finaliza a operação
+8. O sistema exibe a mensagem "Um código de consulta foi gerado e armazenado"
 
-Agendamento de avaliações
-FLUXO PRINCIPAL
+### FLUXOS ALTERNATIVOS
 
-O usuário entra no sistema de avaliações
-O sistema verifica o ID do professor
-O sistema verifica a disciplina associada
-O usuário entra no sistema turma
-o sistema verifica os dados de turma
-O usuário verifica as atividade agendadas
-o usuário finaliza a operação
-O sistema exibe a mensagem "Um código de consulta foi gerado e armazenado"
-FLUXOS ALTERNATIVOS
+*Não existe atividade agendadas
+1. o sistema verifica os dados de turma
+2. O sistema exibe a mensagem "Não existem atividades agendadas"
+3. O sistema retorna a tela inicial
 
-Não existe atividade agendadas
-o sistema verifica os dados de turma
-O sistema exibe a mensagem "Não existem atividades agendadas"
-O sistema retorna a tela inicial
-ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
+1. Disciplina
+2. Turma
+3. Professor
+4. Agendamentos
 
-Disciplina
-Turma
-Professor
-Agendamentos
-REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
-(RN1)Caso não haja agendamentos, o sistema deve informar o usuário e retornar a tela inicial
+* (RN1)Caso não haja agendamentos, o sistema deve informar o usuário e retornar a tela inicial
